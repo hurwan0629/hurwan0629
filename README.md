@@ -3,7 +3,7 @@
 백엔드와 로봇 소프트웨어를 개발하는 **허완**입니다.  
 러닝 코스 추천 서버와 자율주행 수거 로봇을 만들었습니다.
 
-<a href="https://app.notion.com/p/1be117a41d4d80feae10fe11f2262b54"><img src="./assets/profile/portfolio.png" height="35" alt="포트폴리오"></a> <a href="https://hurwan.tistory.com/"><img src="./assets/profile/blog.png" height="35" alt="기술 블로그"></a> <a href="https://youtu.be/O5wU0mb-nH8"><img src="./assets/profile/video.png" height="35" alt="줍줍 시연 영상"></a>
+<a href="https://app.notion.com/p/1be117a41d4d80feae10fe11f2262b54"><img src="./assets/profile/portfolio.png" width="127" alt="포트폴리오"></a> <a href="https://hurwan.tistory.com/"><img src="./assets/profile/blog.png" width="133" alt="기술 블로그"></a> <a href="https://youtu.be/O5wU0mb-nH8"><img src="./assets/profile/video.png" width="150" alt="줍줍 시연 영상"></a>
 
 ## Selected Projects
 

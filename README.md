@@ -32,4 +32,4 @@
 
 ## Currently Learning
 
-[Space Z](https://github.com/hurwan0629/kdt-final-3-space-z/tree/main/src/space_z/rl)의 강화학습 코드를 다시 읽으며 에이전트의 관찰값과 보상 계산 방식을 살펴볼 계획입니다.
+여러 뛰어난 개발자 분들의 블로그를 따라가며 기본기를 강화하고 실무 환경을 따라가고 있습니다.

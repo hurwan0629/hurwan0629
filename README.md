@@ -2,7 +2,7 @@
 
 I'm **Hurwan**, an AI service developer interested in building practical systems that connect AI, backend services, and robotics.
 
-<a href="https://app.notion.com/p/1be117a41d4d80feae10fe11f2262b54"><img src="./assets/profile/portfolio-en.svg" width="108" alt="Portfolio"></a> <a href="https://hurwan.tistory.com/"><img src="./assets/profile/blog-en.svg" width="115" alt="Tech Blog"></a> <a href="https://youtu.be/O5wU0mb-nH8"><img src="./assets/profile/video-en.svg" width="132" alt="Robot Demo"></a> <a href="https://github.com/hurwan0629#js-contribution-activity-description"><img src="./assets/profile/activity-en.svg" width="154" alt="GitHub Activity"></a>
+<a href="https://app.notion.com/p/1be117a41d4d80feae10fe11f2262b54"><img src="./assets/profile/portfolio-en.svg?v=2" width="108" alt="Portfolio"></a> <a href="https://hurwan.tistory.com/"><img src="./assets/profile/blog-en.svg?v=2" width="115" alt="Tech Blog"></a> <a href="https://youtu.be/O5wU0mb-nH8"><img src="./assets/profile/video-en.svg?v=2" width="132" alt="Robot Demo"></a> <a href="https://github.com/hurwan0629#js-contribution-activity-description"><img src="./assets/profile/activity-en.svg?v=2" width="154" alt="GitHub Activity"></a>
 
 ## Selected Projects
 

@@ -21,10 +21,14 @@ I'm **Hurwan**, an AI service developer interested in building practical systems
 
 | Area | Technologies used in projects |
 | --- | --- |
-| Backend & Data | Node.js, FastAPI, PostgreSQL, PostGIS, Docker |
+| Programming Languages | Python, JavaScript, Java |
+| Frontend | Next, React, JSP |
+| Backend | FastAPI, Node.js, Spring Boot, Servlet |
+| Database | PostgreSQL, Oracle, MySQL, PostGIS |
+| AI & Machine Learning | YOLO, PyTorch, Hugging Face, Gymnasium |
+| Robotics | ROS 2, Nav2 |
 | Real-Time Communication | WebSocket, Socket.IO, WebRTC, mediasoup |
-| Robotics & AI | Python, ROS 2, YOLO, PyTorch, Gymnasium |
-| Web | React, Java, Servlet, JSP |
+| Infrastructure | Linux, Docker, Docker Compose |
 
 ## Timeline
 
